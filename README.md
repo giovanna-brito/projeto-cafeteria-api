@@ -73,4 +73,5 @@ projeto-cafeteria-api/
 
 ## Autores
 
-- Giovanna
+- Giovanna Brito
+- Arthur Botinha
