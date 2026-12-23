@@ -54,6 +54,9 @@ projeto-cafeteria-api/
 ├── requirements.txt
 └── README.md
 ```
+## Modelo do banco de dados
+
+![Diagrama do banco de dados](docs/der.png)
 
 ## Endpoints planejados
 
